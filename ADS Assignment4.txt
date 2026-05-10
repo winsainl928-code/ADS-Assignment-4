@@ -1,0 +1,63 @@
+task 1
+
+start at a: mark a visited
+
+move to c:(first in a's list) mark c visited
+
+move to b:(first unvisited in c's list) mark b visited
+
+move to e:(first unvisited in b's list) mark e visited
+
+move to g:(first unvisited in e's list) mark g visited
+
+move to f:(first unvisited in g's list) mark f visited
+
+backtrack: f, g, e, b all have no more unvisited neighbors return to c
+
+move to d: (next unvisited in c's list) mark d visited
+
+done
+
+final dfs order: a, c, b, e, g, f, d
+
+task 2
+
+level 0: start with a
+
+level 1: visit all direct neighbors of a in order: c, b, d
+
+level 2: visit neighbors of the nodes in level 1:
+
+from c: no new nodes
+
+from b: visit e and g
+
+from d: no new nodes
+
+level 3: visit neighbors of the nodes in level 2:
+
+from e: visit f
+
+final bfs order: a, c, b, d, e, g, f
+
+task 4
+
+available routes and calculations:
+
+route 1: edinburgh -> perth -> dundee
+
+distance: 100 + 60 = 160
+
+route 2: edinburgh -> glasgow -> stirling -> perth -> dundee
+
+distance: 70 + 50 + 40 + 60 = 220
+
+route 3: edinburgh -> stirling -> perth -> dundee
+
+distance: 50 + 40 + 60 = 150
+
+shortest path result:
+
+optimal route: edinburgh -> stirling -> perth -> dundee
+
+total distance: 150
